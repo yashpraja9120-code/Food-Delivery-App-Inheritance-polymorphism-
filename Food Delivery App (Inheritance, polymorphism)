@@ -1,0 +1,47 @@
+# Parent Class
+class Restaurant:
+
+    def delivery_charge(self):
+        print("Delivery charge depends on restaurant")
+
+
+# Child Class 1
+class Zomato(Restaurant):
+
+    def delivery_charge(self):
+        print("Zomato Delivery Charge: ₹40")
+
+
+# Child Class 2
+class Swiggy(Restaurant):
+
+    def delivery_charge(self):
+        print("Swiggy Delivery Charge: ₹30")
+
+
+# Child Class 3
+class Dominos(Restaurant):
+
+    def delivery_charge(self):
+        print("Dominos Delivery Charge: ₹20")
+
+
+# Child Class 4
+class KFC(Restaurant):
+
+    def delivery_charge(self):
+        print("KFC Delivery Charge: ₹50")
+
+
+# Objects
+z = Zomato()
+s = Swiggy()
+d = Dominos()
+k = KFC()
+
+
+# Polymorphism
+z.delivery_charge()
+s.delivery_charge()
+d.delivery_charge()
+k.delivery_charge()
